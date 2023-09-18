@@ -1,1 +1,6 @@
-Welcome to the System wiki!
+## Stuff Packer for manage your stuff the right way
+
+Sometimes it can be difficult to know what to pack in your bag, it can also be difficult to know the weight of the bag.
+With this tool you can organize your packing into lists and categories, get full controle of your gadgets and get a good overview of the weight.
+
+If you pack with this tool, you will soon discover that you can save weight and space on several things.
